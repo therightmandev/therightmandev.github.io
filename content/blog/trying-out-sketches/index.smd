@@ -1,0 +1,17 @@
+---
+.title = "Trying out sketches in a new blog",
+.date = .date("2026-01-12T00:00:00"),
+.layout = "post.shtml",
+---
+
+# Motivation
+
+I've been wanting to have a blog where I can write about my opinions and also have a way to express some not yet developed artistic ideas. I'm drawn to this idea of a minimalist style as well as including little sketches that I draw.
+
+[An example of a sketch.](<$image.asset("boat.png").alt("A little boat.")>)
+
+If I stick with this, I will probably want to have a way to draw with a pen on a tablet in the future, because I hate drawing with the mouse.
+
+Well, that is mostly it. I will try not to overthink my posts too much and keep them short and to the point.
+
+[ ](<$image.asset("the_end.png").alt("The end.")>)

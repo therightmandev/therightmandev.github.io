@@ -1,0 +1,10 @@
+---
+.title = "Homepage",
+.date = .date("2026-01-12T00:00:00"),
+.layout = "index.shtml",
+---
+
+The homepage of therightman.
+
+TODO: I plan to copy the content of [therightman.icu](https://therightman.icu) to this page.
+
