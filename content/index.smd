@@ -10,7 +10,8 @@ The goal of this website is to be my little internet home where people can get t
 
 
 # [Projects]($section.id('featured-projects'))
-TODO: links to projects ajudaosanimais and sapatosvegan
+- [AjudaOsAnimais](https://therightman.icu/ajudaosanimais)
+- [SapatosVegan](https://therightman.icu/sapatosvegan)
 
 # [Now]($section.id('now'))
 - Working at Salsify
@@ -21,5 +22,6 @@ Updated December 3rd, 2026
 
 # [Contact]($section.id('contact'))
 
-If you want to get in touch, send me an email at [therightmandev@gmail.com](mailto:therightmandev@gmail.com)
+
+If you want to get in touch, send me an email at [therightmandev@gmail.com]($link.url('mailto:therightmandev@gmail.com').attrs('highlight'))
 

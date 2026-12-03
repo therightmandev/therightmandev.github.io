@@ -23,7 +23,7 @@ html {
   display: flex;
   flex-direction: row;
   justify-content: center;
-  background-color: #111;
+  background-color: #013444;
 }
 
 body {
@@ -54,6 +54,15 @@ pre {
 
 img {
   max-width: 100vw;
+}
+
+.highlight {
+  color: orange;
+}
+
+h1 a {
+  color: #ddd;
+  text-decoration: none;
 }
 
 .block {
