@@ -4,7 +4,22 @@
 .layout = "index.shtml",
 ---
 
-The homepage of therightman.
+Hi, my name is Salvador Telo Alves and I usually go by therightman online. I live in Portugal and my interests include animal rights, software, living a good life and snowboarding.
 
-TODO: I plan to copy the content of [therightman.icu](https://therightman.icu) to this page.
+The goal of this website is to be my little internet home where people can get to know some parts of me and where I can hopefully live a more active life in the sense that I am creating more and consuming less.
+
+
+# [Projects]($section.id('featured-projects'))
+TODO: links to projects ajudaosanimais and sapatosvegan
+
+# [Now]($section.id('now'))
+- Working at Salsify
+- Trying to create more things of my own and consume less things
+
+Updated December 3rd, 2026
+
+
+# [Contact]($section.id('contact'))
+
+If you want to get in touch, send me an email at [therightmandev@gmail.com](mailto:therightmandev@gmail.com)
 

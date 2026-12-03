@@ -12,6 +12,10 @@ I've been wanting to have a blog where I can write about my opinions and also ha
 
 If I stick with this, I will probably want to have a way to draw with a pen on a tablet in the future, because I hate drawing with the mouse.
 
+# New Blog
+
+I also decided to restart my blog using open source technologies instead webflow. I decided to use [Zine](https://zine-ssg.io/) for this.
+
 Well, that is mostly it. I will try not to overthink my posts too much and keep them short and to the point.
 
 [ ](<$image.asset("the_end.png").alt("The end.")>)
