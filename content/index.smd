@@ -1,5 +1,5 @@
 ---
-.title = "Homepage",
+.title = "homepage",
 .date = .date("2026-01-12T00:00:00"),
 .layout = "index.shtml",
 ---
@@ -9,18 +9,22 @@ Hi, my name is Salvador Telo Alves and I usually go by therightman online. I liv
 The goal of this website is to be my little internet home where people can get to know some parts of me and where I can hopefully live a more active life in the sense that I am creating more and consuming less.
 
 
-# [Projects]($section.id('featured-projects'))
+# [projects]($section.id('featured-projects'))
 - [AjudaOsAnimais](https://therightman.icu/ajudaosanimais)
 - [SapatosVegan](https://therightman.icu/sapatosvegan)
 
-# [Now]($section.id('now'))
+# [now]($section.id('now'))
 - Working at Salsify
 - Trying to create more things of my own and consume less things
 
-Updated December 3rd, 2026
+_Updated December 3rd, 2026_
+
+# [links]($section.id('links'))
+- [Github](https://github.com/therightmandev)
+- [Blog](https://github.com/therightmandev)
 
 
-# [Contact]($section.id('contact'))
+# [contact]($section.id('contact'))
 
 
 If you want to get in touch, send me an email at [therightmandev@gmail.com]($link.url('mailto:therightmandev@gmail.com').attrs('highlight'))

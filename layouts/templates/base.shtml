@@ -16,9 +16,9 @@
 	<body id="body">
 		<h1 class="site-title" :text="$site.title"></h1>
 		<nav>
-			<a class="highlight" href="$site.page('').link()">Home</a>
+			<a class="$site.page('').isCurrent().then('highlight')" href="$site.page('').link()">Home</a>
 			&nbsp; • &nbsp;
-			<a class="highlight" href="$site.page('blog').link()">Blog</a>
+			<a class="$site.page('blog').isCurrent().then('highlight')" href="$site.page('blog').link()">Blog</a>
 		</nav>
 		<super>
 	</body>

@@ -1,6 +1,6 @@
 ---
 .title = "Trying out sketches in a new blog",
-.date = .date("2026-01-12T00:00:00"),
+.date = .date("2026-12-01T00:00:00"),
 .layout = "post.shtml",
 ---
 
