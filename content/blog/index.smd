@@ -1,0 +1,12 @@
+---
+.title = "Blog",
+.date = .date("1990-01-01T00:00:00"),
+.layout = "blog.shtml",
+.alternatives = [.{
+    .name = "rss",
+    .layout = "blog.xml",
+    .output = "index.xml",
+}],
+---
+
+I don't use AI to write my blog posts. In fact, part of the inspiration to write here came from me seeing people that I know writing on Linkedin and using Claude as their voice instead of using their own voice. It created an anguish and a desire in me to hear their voice and also to express my own.
