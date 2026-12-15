@@ -11,6 +11,10 @@
 		<script defer src="$site.asset('temml.min.js').link()"></script>
 		<script defer src="$site.asset('render-mathtex.js').link()"></script>
 		<!-- /mathtex -->
+
+		<!-- Analytics -->
+		<script defer src="https://cloud.umami.is/script.js" data-website-id="94514ab1-2932-4cee-90a8-c22bb008fb24"></script>
+
 		<super>
 	</head>
 	<body id="body">
